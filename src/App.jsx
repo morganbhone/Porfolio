@@ -4,7 +4,7 @@ import './App.css'; // <-- This links your custom style rules directly!
 export default function App() {
   // Configured data profile
   const portfolioData = {
-    name: "Bhone Pyae Aye",
+    name: "Morgan Bhone",
     title: "Full-Stack Developer & Educator",
     bio: "Building impactful digital solutions, from real-time machine learning applications to scalable e-learning platforms.",
     skills: ["React", "JavaScript", "Python", "Node.js", "PHP", "MySQL"],
@@ -48,7 +48,7 @@ export default function App() {
       
       {/* 1. HERO SECTION */}
       <header className="section-wrapper hero">
-        <p className="hero-subtitle">Hi, my name is</p>
+        <p className="hero-subtitle">Hi, My name is</p>
         <h1 className="hero-name">{name}</h1>
         <h2 className="hero-title">{title}</h2>
         <p className="hero-bio">{bio}</p>
